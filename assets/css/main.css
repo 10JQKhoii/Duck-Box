@@ -1,0 +1,33 @@
+#main .header{
+    display: flex;
+    width: 100%;
+    height: 130px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: var(--black-color);
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+#main .header__logo{
+    width: 101px;
+    height:auto;
+}
+
+#main .header__nav{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+#main .header__search,
+#main .header__user,
+#main .header__menu{
+    font-size: 30px;
+    color: var(--white-color);
+    
+}

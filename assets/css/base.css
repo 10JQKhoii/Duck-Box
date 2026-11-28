@@ -1,0 +1,15 @@
+:root{
+    --white-color: #fff;
+    --black-color: #000;
+}
+
+*{
+    margin: 0;
+    box-sizing: inherit;
+}
+
+html{
+    margin: 0;
+    font-family: 'Agrave Pro', sans-serif;
+    box-sizing: border-box;
+}
