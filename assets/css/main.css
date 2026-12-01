@@ -1,33 +1,193 @@
+/* Thanh header */
 #main .header{
-    display: flex;
-    width: 100%;
-    height: 130px;
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
     z-index: 1000;
-    background-color: var(--black-color);
+    width: 100%;
+    height: 105px;
+    display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 50px;
+    background-color: var(--black-color);
 }
 
+/* Logo trên thanh header */
 #main .header__logo{
     width: 101px;
-    height:auto;
+    height: auto;
+    margin-top: 10px;
+    margin-left: 50px;
 }
 
+/* Nút chức năng */
 #main .header__nav{
     display: flex;
     list-style: none;
-    gap: 30px;
+    margin-right: 50px;
+    gap: 40px;
 }
 
 #main .header__search,
 #main .header__user,
 #main .header__menu{
-    font-size: 30px;
     color: var(--white-color);
-    
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Khung tìm kiếm lúc tắt */
+#main .header__searchBox {
+    width: 800px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    margin-left: 100px;
+    padding: 5px;
+    border-radius: 15px;
+    background-color: white;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(180px) scale(0.9);
+    transition: all 1s ease;
+}
+
+/* Khung tìm kiếm lúc mở */
+#main .header__searchBox.active{
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0) scale(1);
+}
+
+#main .header__inputsearch{
+    flex: 1;
+    padding-left: 15px;
+    border: none;
+    outline: none;
+    font-size: large;
+    font-family: 'Agrave Pro', sans-serif;
+}
+
+#main .header__searchButton{
+    width: 33px;
+    height: 33px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--black-color);
+    color: var(--white-color);
+    cursor: pointer;
+}
+
+#main .header__searchButton:hover{
+    opacity: 0.5;
+}
+
+
+/* Các chức năng trong menu */
+#main .header__menuList {
+    position: absolute;
+    left: 300px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(30px);
+    transition: all 0.9s ease;
+}
+
+/* Danh sách menu lúc mở */
+#main .header__menuList.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+/* Các mục chức năng */
+#main .header__menuList a {
+    color: var(--white-color);
+    font-size: large;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#main .header__menuList a:hover {
+    color: #aaa;
+}
+
+/* Khung slider */
+#main .slider{
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 800px;
+}
+
+/* Danh sách ảnh */
+#main .slider__list {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    transition: transform 1s ease;
+}
+
+/* Từng ảnh */
+#main .slider__item {
+    width: calc(100% / 3);
+}
+
+#main .slider__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Nút trái phải */
+#main .slider__prev,
+#main .slider__next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#main .slider__prev {
+    left: 25px;
+}
+
+#main .slider__next {
+    right: 25px;
+}
+
+/* Dấu chấm */
+#main .slider__dots {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+#main .slider__dots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: white;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+#main .slider__dots span.active {
+    opacity: 1;
+    background: white;
 }

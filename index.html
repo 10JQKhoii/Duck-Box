@@ -19,8 +19,21 @@
             <a href="index.html">
                 <img src="./assets/img/logo/logo.jpg" alt="Logo" class="header__logo">
             </a>
-            <ul class="header__nav">
-                <li class="header__search ">
+            <div class="header__searchBox">
+                <input type="text" placeholder="Tìm kiếm cơ sở khách sạn, homestay, ..." class="header__inputsearch">
+                <button class="header__searchButton">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+            <nav class="header__menuList">
+                <a href="index.html">Trang chủ</a>
+                <a href="">Hệ thống cơ sở</a>
+                <a href="">Đặt phòng</a>
+                <!-- <a href="" class="header_menuList--logined">Đơn phòng</a>
+                <a href="" class="header_menuList--logined">Quản lý</a> -->
+            </nav>
+            <ul class="header__nav" >
+                <li class="header__search" >
                     <i class="fa-solid fa-magnifying-glass"></i></li>
                 <li class="header__user">
                     <a href="login.html" >
@@ -34,12 +47,36 @@
         </header>
 
         <div class="container">
-
+            <section class="slider">
+                <div class="slider__list">
+                    <div class="slider__item">
+                        <img src="./assets/img/slider/slider1.jpg" alt="Slider 1">
+                    </div>
+                    <div class="slider__item">
+                        <img src="./assets/img/slider/slider2.jpg" alt="Slider 2">
+                    </div>
+                    <div class="slider__item">
+                        <img src="" alt="Slider 3">
+                    </div>
+                </div>
+                <button class="slider__prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="slider__next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <div class="slider__dots">
+                    <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </section>
         </div>
-
+        
         <footer class="footer">
 
         </footer>
     </div>
+<script src="./assets/js/main.js"></script>
 </body>
 </html>
